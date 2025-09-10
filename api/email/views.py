@@ -1,0 +1,1 @@
+# Views for email app

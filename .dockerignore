@@ -1,0 +1,147 @@
+# Version control
+.git
+.gitignore
+.gitattributes
+
+# Docker files (not needed inside container)
+Dockerfile*
+docker-compose*
+.dockerignore
+.docker/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments (not needed in container)
+venv/
+.venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Environment files (handled by Docker)
+.env
+*.env
+config.env
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.vim/
+.emacs.d/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Icon?
+
+# Testing and coverage
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+htmlcov/
+
+# Logs (will be generated in container)
+logs/
+*.log
+
+# Local development files
+local_settings.py
+.local/
+
+# Documentation
+docs/
+*.md
+README*
+CHANGELOG*
+LICENSE*
+
+# Static files (will be collected in container)
+staticfiles/
+static_root/
+
+# Media files (usually mounted as volume)
+media/
+
+# Database files (usually external or volume)
+*.sqlite3
+*.db
+db.sqlite3
+postgres_data/
+elasticsearch_data/
+redis_data/
+
+# Node modules (if any)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+.temp/
+*.bak
+*.backup
+*.old
+*.orig
+
+# Jupyter notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Profiling
+.prof
+
+# SSL certificates
+*.pem
+*.crt
+*.key
+
+# Backup files
+*.bak
+*.backup
+
+# Compiled translations
+*.mo
+
+# Local configuration
+local_config.py
+
